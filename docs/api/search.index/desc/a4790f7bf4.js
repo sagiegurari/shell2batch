@@ -1,0 +1,1 @@
+rd_("CnConverts the provided shell script and returns the windows \xe2\x80\xa6kshell2batch")
