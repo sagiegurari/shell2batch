@@ -1,5 +1,9 @@
 ## CHANGELOG
 
+### v0.4.6 (2026-12-28)
+
+* Maintenance - Upgrade dependencies
+
 ### v0.4.5 (2022-11-01)
 
 * Fix: convert to del for file paths with -r in them #20
